@@ -1,5 +1,7 @@
 h1 {
-    padding-inline: initial;
+    color:green;
+    text-align: justify;
+    margin:30px; /* define margen */
 }
 
 
